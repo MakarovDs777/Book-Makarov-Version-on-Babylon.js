@@ -23,3 +23,7 @@
 Теперь сделаем картинки Base64 что ужать как можно больше картинок в код.
 
 [Book Reader Makarov Version (Version 5 - Base64 images from code + captions under the pictures) | Babylon.js Playground](https://playground.babylonjs.com/#EH7WOD)
+
+Тоже самое что и предыдущая только с GIF.
+
+[Book Reader Makarov Version (Version 6 - Base64 GIF's from code + captions under the gif's) | Babylon.js Playground](https://playground.babylonjs.com/#V3W7BS)
