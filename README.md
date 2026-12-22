@@ -27,3 +27,8 @@
 Тоже самое что и предыдущая только с GIF.
 
 [Book Reader Makarov Version (Version 6 - Base64 GIF's from code + captions under the gif's) | Babylon.js Playground](https://playground.babylonjs.com/#V3W7BS)
+
+При клике на плоскость открывается книга.
+
+[Book Reader Makarov Version (Version 7 - The book opens when you click on the activation plane) | Babylon.js Playground](https://playground.babylonjs.com/#FQM2KX)
+
