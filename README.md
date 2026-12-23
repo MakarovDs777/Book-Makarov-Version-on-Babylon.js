@@ -34,4 +34,4 @@
 
 Теперь сделаем тоже самое только много книг а не одна.
 
-[Book Reader Makarov Version (Version 8 - More books opens when you click on the activation planes) | Babylon.js Playground](https://playground.babylonjs.com/#7LB16X)
+[Book Reader Makarov Version (Version 8 - More books opens when you click on the activation planes) | Babylon.js Playground](https://playground.babylonjs.com/#7LB16X#1)
